@@ -59,7 +59,7 @@
 
 ### ブランチ運用
 
-1. 作業前に `develop` から新しいブランチを作成する
+1. 作業前に `main` から新しいブランチを作成する
 1. ブランチ命名規則の詳細は `docs/04-internal/policies/branch-naming-rules.mdx` を参照
 1. 必ずGitHub Issueを作成してからブランチを作成する
 
